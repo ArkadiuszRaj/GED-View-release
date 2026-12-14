@@ -101,8 +101,8 @@ too, `src/view-shell/docs/manifest-interfejsu.md`.
   (with the age at each), the photos, the notes, the contact and the sources (MyHeritage's
   citations with their link and text).
 - **Home** (H): the person the tree starts with and everyone's relationship is given to;
-  **Set as home** in the Person panel. Kept per tree in the browser, as is the person last
-  shown.
+  **Set as home** in the Person panel. Kept per tree (in the browser and by the server, `prefs.json`), as is the person
+  last shown.
 - **People**: everyone, by surname; the search finds the words in the names, maiden and
   married names, years and places, without the Polish letters (*lodz* finds *Łódź*). Enter:
   the first one found.
@@ -168,5 +168,7 @@ to it, again when the `.ged` has changed and the catalog has not been changed in
 
 ## Licence
 
-Copyright © 2026 Arkadiusz Raj (hijax_pl). GPL-3.0 (`LICENSE`).
+Copyright © 2024–2026 Arkadiusz Raj. Freeware: free to use, also commercially, and to pass on
+unmodified; no warranty. The full text: [LICENSE](LICENSE); the components of other authors in
+a package and their licences: its THIRD-PARTY-NOTICES.
 
