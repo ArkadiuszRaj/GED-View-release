@@ -25,6 +25,10 @@ The packages are on the [latest release](https://github.com/ArkadiuszRaj/GED-Vie
 | any Linux | `ged-viewer-<version>-x86_64.AppImage` | `chmod +x` and run it |
 | macOS (Apple silicon) | `ged-viewer-<version>-macos-arm64.tar.gz` | `tar xzf …`, then `./install.sh` in its folder (`--user`: without the password) |
 
+The manual as PDF:
+[GED-View-manual.pdf](https://github.com/ArkadiuszRaj/GED-View-release/releases/latest/download/GED-View-manual.pdf),
+[GED-View-podrecznik.pdf](https://github.com/ArkadiuszRaj/GED-View-release/releases/latest/download/GED-View-podrecznik.pdf).
+
 ## Updates
 
 GED View looks for a newer release by itself and offers it at the bottom right: **Upgrade** fetches it, checks it against the SHA-256 of the release and installs it, **Start the new version** opens the same files in it. **Later** and **Skip this version** keep it as it is. The server fetches it, not the browser (it is not in the browser's downloads). On Windows the installer can replace the files only once the application is closed, so right after the fetch it closes (its other windows too, asked if open), runs `setup.exe /S` and opens the new version; its steps in `%LOCALAPPDATA%\ged-viewer\ged-viewer-upgrade.log`.
@@ -43,10 +47,10 @@ ged-viewer Family.gedcat --no-open   # only the server: open the printed address
 
 ## Documentation
 
-In Polish, and in the program (**Help**, F1): docs/podrecznik.md, the
-manual (the first catalog, the chart, the panels, editing, catalogs, import and export, PDF
+In the program (**Help**, F1, in the page's language): docs/manual.md and
+docs/podrecznik.md (Polish), the manual (installing and the updates, the first catalog, the chart, the panels, editing, catalogs, import and export, PDF
 and print, the photos of MyHeritage, the command line, the keys), and
-docs/baza-danych.md, the database (the tables and their columns, the
+docs/baza-danych.md (Polish), the database (the tables and their columns, the
 view `people`, SQL queries, changes by hand, the import, the HTTP API). For the developers:
 [the interface manifest](https://github.com/ArkadiuszRaj/View-Shell/blob/main/docs/manifest-interfejsu.md) in View-Shell, the manifest of the menus, the toolbars and the zones of the window (what
 goes where and why, what the other programs of the family take from it and from SEL).
@@ -128,8 +132,8 @@ too, `src/view-shell/docs/manifest-interfejsu.md`.
 - **Export** (Catalog, Info): **GEDCOM with the photos (.zip)**: the `.ged` and every picture
   (`photos/<key>.jpg`), which GED View imports again as it was and other programs read as a
   GEDCOM with its media; **GEDCOM (.ged)**: the file alone, the photos as their links.
-- **Help** (F1): the manual (with its pictures) and the description of the database, drawn
-  from `docs/`; **Help › Keyboard shortcuts**, **About GED View**.
+- **Help** (F1): the manual in the page's language (with its pictures) and the description of
+  the database, drawn from `docs/`; **Help › Keyboard shortcuts**, **About GED View**.
 - **View**: the theme (dark or light), the language of the page (the language of the browser
   at first), the panels, full screen. The settings of the chart (generations, branch, photos)
   are in the **View** panel, the frequent ones in the View menu too (✓ Photos, P); **Edit** is
