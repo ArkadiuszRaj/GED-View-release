@@ -23,7 +23,7 @@ The packages are on the [latest release](https://github.com/ArkadiuszRaj/GED-Vie
 | Windows, portable | `ged-viewer-<version>-win64.zip` | unzip anywhere, run `ged-viewer.exe` |
 | Debian, Ubuntu | `ged-viewer_<version>_amd64.deb` | `sudo apt install ./ged-viewer_<version>_amd64.deb`; the menu entry, `ged-viewer` on the command line |
 | any Linux | `ged-viewer-<version>-x86_64.AppImage` | `chmod +x` and run it |
-| macOS (Apple silicon) | `ged-viewer-<version>-macos-arm64.tar.gz` | `tar xzf …`, then `./install.sh` in its folder (`--user`: without the password) |
+| macOS (Apple silicon) | `ged-viewer-<version>-macos-arm64.zip` | GED View.app: drag it into Applications; not signed by Apple, so the first time System Settings › Privacy & Security › Open Anyway. For the Terminal: `…-macos-arm64.tar.gz` with `./install.sh` |
 
 The manual as PDF:
 [GED-View-manual.pdf](https://github.com/ArkadiuszRaj/GED-View-release/releases/latest/download/GED-View-manual.pdf),
